@@ -78,6 +78,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +93,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0037-sudoku-solver/) | Hard |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +116,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -127,6 +130,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,6 +139,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -148,4 +153,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0018-4sum](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0018-4sum/) | Medium |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 <!---LeetCode Topics End-->
