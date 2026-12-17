@@ -32,6 +32,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0014-longest-common-prefix/) | Easy |
 | [0022-generate-parentheses](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0022-generate-parentheses/) | Medium |
@@ -98,6 +99,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0037-sudoku-solver](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0037-sudoku-solver/) | Hard |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Dancing Links
@@ -183,6 +185,7 @@
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
