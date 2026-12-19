@@ -16,6 +16,7 @@
 | [0189-rotate-array](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0189-rotate-array/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0216-combination-sum-iii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0904-fruit-into-baskets](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -102,6 +103,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0037-sudoku-solver](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0037-sudoku-solver/) | Hard |
+| [0904-fruit-into-baskets](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
@@ -187,6 +189,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0904-fruit-into-baskets](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Yashpandey0912/Leetcode-Sol/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Prefix Sum
